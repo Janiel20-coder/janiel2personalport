@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn"
+                aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Oruku Joy Aghogho</span></h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+                I am passionate about technology and creating
+                beautiful, responsive and user-friendly websites.
+                I enjoy turning ideas into digital experiences.
+            </p>
+
+            <a href="#projects" class="btn">View My Projects</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpeg"
+                 alt="My profile photograph">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <img src="images/profile.jpeg" alt="About me">
+
+            <div>
+                <h3>Who I Am</h3>
+
+                <p>
+                    My name is Oruku Joy Aghogho. I am an aspiring
+                    Frontend Developer with a passion for technology
+                    and digital innovation.
+
+                    I have experience in computer operations and
+                    I am developing my skills in web development.
+
+                    My goal is to build modern websites that are
+                    attractive, accessible and easy to use.
+                </p>
+
+                <p>
+                    I am committed to continuous improvement,
+                    creativity and professional growth in the
+                    technology industry.
+                </p>
+
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <h2 class="section-title">My Technical Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <p>Creating website structures.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS3</h3>
+                <p>Styling and designing responsive websites.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Making websites interactive.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Bootstrap</h3>
+                <p>Building responsive website layouts.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git & GitHub</h3>
+                <p>Managing and publishing projects.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Computer Operations</h3>
+                <p>Computer applications and digital productivity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="images/project1.jpeg" alt="Project one">
+                <h3>Personal Portfolio</h3>
+                <p>A personal website built with HTML, CSS and JavaScript.</p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <img src="images/project2.jpeg" alt="Project two">
+                <h3>Landing Page</h3>
+                <p>A modern and responsive landing page design.</p>
+                <span>HTML | CSS | Bootstrap</span>
+            </div>
+
+            <div class="project-card">
+                <img src="images/project3.jpeg" alt="Project three">
+                <h3>User Directory</h3>
+                <p>A user directory that fetches information from an API.</p>
+                <span>HTML | CSS | JavaScript | API</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>
+            I would love to connect with you and discuss
+            opportunities in technology.
+        </p>
+
+        <div class="contact-details">
+            <p>Email: <a href="mailto:yourname@example.com">
+                orukujoyaghogho12@gmail.com</a></p>
+
+            <p>X:
+                <a href="@OrukuJoyAghogho"
+                   target="X">@orukujoyaghogho</a>
+            </p>
+
+            <p>GitHub:
+                <a href="https://github.com/Janiel20-coder/http-janiel/"
+                   target="_blank">https://github.com/janiel</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p> <span id="year"></span> Oruku Joy Aghogho.
+            All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
